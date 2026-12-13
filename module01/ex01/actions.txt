@@ -1,0 +1,19 @@
+| Action                                                                                 | Owner                    | Deadline                                 |
+|----------------------------------------------------------------------------------------|--------------------------|------------------------------------------|
+| Reply to Sofia about the packaging deadline and client approval questions              | Me                       | Today (on return)                        |
+| Confirm packaging file due date and approval requirements with Helena                  | Me                       | Not specified                            |
+| Send Marek a short AUBE update: status, risks and suggestions                          | Me                       | In 2 days, before 9:00                   |
+| Call Helena: reassure; firm quantities (1,500 at launch, not 2,000; offer 300 later)   | Me                       | Within the next few days                 |
+| Send matt brass renders to Helena                                                      | Sofia                    | In 3 days                                |
+| Confirm globe quantity to Aiko (1,500 or more, subject to client agreement)            | Thomas                   | In 4 days                                |
+| Book globe transport (carrier slot depends on quantity confirmation)                   | Aiko                     | Not specified (quantity due in 4 days)   |
+| Produce 3 matt brass prototypes for Bazar Betelgeuse                                   | Thomas                   | In 9 days                                |
+| Add new Bazar Betelgeuse logo to AUBE packaging, following new brand guidelines        | Sofia (offered)          | To be confirmed (logo changes in 10 days)|
+| Deliver confirmed 1,500 globes to Lumio's Light City site                              | Kofi (Santraginus Glass) | In 21 days                               |
+| Assemble 1,500 lamps (2 weeks); Thomas warns there is no scheduling margin             | Thomas                   | In 35 days (calculated)                  |
+| Transport 1,500 lamps to client (3 days); dates give 4 spare days, verify with Thomas  | Not specified            | In 38 days (calculated)                  |
+| Launch AUBE range in 35 stores (date is non-negotiable)                                | Me                       | In 42 days                               |
+| If client agrees: order 300 extra globes                                               | Not specified            | Not specified                            |
+| If client agrees: deliver 300 extra globes, 1 week after first delivery                | Kofi (Santraginus Glass) | In 28 days                               |
+| If client agrees: assemble 300 extra lamps                                             | Thomas                   | Not specified (after launch)             |
+| If client agrees: deliver 300 extra lamps separately, 1 week after launch              | Not specified            | In 49 days                               |

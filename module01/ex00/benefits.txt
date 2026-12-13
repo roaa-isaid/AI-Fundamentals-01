@@ -1,0 +1,20 @@
+| Benefit                | Organisation                | Main conditions                                  | Portal section |
+|------------------------|-----------------------------|--------------------------------------------------|----------------|
+| Work Mobility Pass     | Galactic Housing Fund       | Private company with at least 10 employees (40). | §1             |
+|                        |                             | Work-related move to another planet.             |                |
+|                        |                             | Apply before paying any moving costs.            |                |
+|                        |                             |                                                  |                |
+| Towel Grant            | Galactic Mobility Office    | CONDITIONAL:                                     | §4             |
+|                        |                             | Move main residence to another planet.           |                |
+|                        |                             | Annual household income below €60,000 (unknown). |                |
+|                        |                             | Apply within 3 months of moving in.              |                |
+|                        |                             |                                                  |                |
+| Moving costs deduction | Galactic Tax Administration | Change of workplace.                             | §5             |
+|                        |                             | Deduct actual expenses instead of 10% allowance. |                |
+|                        |                             | Keep all receipts.                               |                |
+|                        |                             | Worthwhile if expenses exceed the 10% allowance. |                |
+|                        |                             |                                                  |                |
+| Employer contribution  | Your employer               | CONDITIONAL:                                     | §6             |
+|                        |                             | Relocation due to headquarters transfer.         |                |
+|                        |                             | Depends on company or collective agreement.      |                |
+|                        |                             | Contact the human resources department.          |                |
